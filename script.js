@@ -1,4 +1,4 @@
-const fruitinput = document.getElementById('fruitnameinput');
+const fruitinput = document.getElementById('fruitNameInput');
 const item1 = document.getElementById('fruitItem1');
 const item2 = document.getElementById('fruitItem2');
 const item3 = document.getElementById('fruitItem3');
