@@ -7,8 +7,6 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <label for="fruitInput" id="fruitinputlabel">Fruit Type:</label><br>
-    <input type="text" id="fruitInput" placeholder="Enter a fruit type"><br>
     <label for="fruitNameInput" id="fruitnameinputlabel">Fruit Name:</label><br>
     <input type="text" id="fruitNameInput" placeholder="Enter a fruit name"><br>
     <button id="addFruitButton" onclick="addFruit()">Add Fruit</button><br>
@@ -25,8 +23,8 @@
         <li id="fruitItem9"></li>
         <li id="fruitItem10"></li>
     </ol>
-    <button id="clearFruitsButton">Clear Fruits</button>
-    <button id="checkoutButton">Check out fruits</button>
+    <button id="clearFruitsButton" onclick="clearFruits()">Clear Fruits</button>
+    <button id="checkoutButton" onclick="checkoutFruits()">Check out fruits</button>
     <script src="script.js"></script>
 </body>
 </html>
