@@ -308,11 +308,11 @@ class persimmon extends Pomes {
 		super("Persimmon", 0.5, 15, 81);
 	}
 }
-class pineapple extends Tropical {
-	constructor() {
-		super("Pineapple", 0.8, 10, 50);
-	}
-}
+// class pineapple extends Tropical {
+// 	constructor() {
+// 		super("Pineapple", 0.8, 10, 50);
+// 	}
+//}
 class plum extends Stone {
 	constructor() {
 		super("Plum", 0.4, 20, 46);
