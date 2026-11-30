@@ -50,6 +50,7 @@ function addFruit() {
 	else {
 		alert('Fruit list is full.');
 	}
+	fruitinput.value = '';
 }
 
 function clearFruits() {
@@ -67,4 +68,5 @@ function clearFruits() {
 
 function checkoutFruits() {
 	alert('Fruits checked out!');
+	clearFruits();
 }
