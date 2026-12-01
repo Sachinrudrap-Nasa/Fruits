@@ -9,9 +9,11 @@
 <body>
     <label for="fruitNameInput" id="fruitnameinputlabel">Fruit Name:</label><br>
     <input type="text" id="fruitNameInput" placeholder="Enter a fruit name"><br>
-    <button id="addFruitButton" onclick="addFruit()">Add Fruit</button><br>
+    <button id="addFruitButton" onclick="addFruit(document.getElementById('fruitNameInput').value)">Add Fruit</button><br>
     <label for="fruitList" id="fruitlistlabel">Fruit List:</label><br>
-    <ol id="fruitList"></ol>
+    <ol id="fruitList">
+
+    </ol>
     <button id="clearFruitsButton" onclick="clearFruits()">Clear Fruits</button>
     <button id="checkoutButton" onclick="checkoutFruits()">Check out fruits</button>
     <script src="script.js"></script>
